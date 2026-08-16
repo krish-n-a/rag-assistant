@@ -1,4 +1,4 @@
-# RAG Assistant Project — Non-Technical Flow
+# RAG Assistant Project —  Flow
 
 ## 1. Project Overview
 
